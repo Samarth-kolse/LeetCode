@@ -28,6 +28,7 @@ A collection of LeetCode questions with solutions.
 | [1051-height-checker](https://github.com/Samarth-kolse/LeetCode/tree/master/1051-height-checker) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Samarth-kolse/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1408-string-matching-in-an-array](https://github.com/Samarth-kolse/LeetCode/tree/master/1408-string-matching-in-an-array) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Samarth-kolse/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Samarth-kolse/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Samarth-kolse/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1706-where-will-the-ball-fall](https://github.com/Samarth-kolse/LeetCode/tree/master/1706-where-will-the-ball-fall) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions with solutions.
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Samarth-kolse/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Samarth-kolse/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Samarth-kolse/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Samarth-kolse/LeetCode/tree/master/1732-find-the-highest-altitude) |
 ## Counting Sort
@@ -209,4 +211,5 @@ A collection of LeetCode questions with solutions.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Samarth-kolse/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Samarth-kolse/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->

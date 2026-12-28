@@ -55,6 +55,7 @@ A collection of LeetCode questions with solutions.
 | ------- |
 | [0009-palindrome-number](https://github.com/Samarth-kolse/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Samarth-kolse/LeetCode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/Samarth-kolse/LeetCode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Samarth-kolse/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Samarth-kolse/LeetCode/tree/master/0189-rotate-array) |
 | [0415-add-strings](https://github.com/Samarth-kolse/LeetCode/tree/master/0415-add-strings) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions with solutions.
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Samarth-kolse/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Samarth-kolse/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Samarth-kolse/LeetCode/tree/master/0509-fibonacci-number) |
 ## Memoization

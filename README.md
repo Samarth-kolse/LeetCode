@@ -9,6 +9,7 @@ A collection of LeetCode questions with solutions.
 | [0001-two-sum](https://github.com/Samarth-kolse/LeetCode/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Samarth-kolse/LeetCode/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Samarth-kolse/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0046-permutations](https://github.com/Samarth-kolse/LeetCode/tree/master/0046-permutations) |
 | [0073-set-matrix-zeroes](https://github.com/Samarth-kolse/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Samarth-kolse/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Samarth-kolse/LeetCode/tree/master/0075-sort-colors) |
@@ -216,4 +217,8 @@ A collection of LeetCode questions with solutions.
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Samarth-kolse/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Samarth-kolse/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/Samarth-kolse/LeetCode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->

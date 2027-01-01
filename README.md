@@ -13,6 +13,7 @@ A collection of LeetCode questions with solutions.
 | [0073-set-matrix-zeroes](https://github.com/Samarth-kolse/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Samarth-kolse/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Samarth-kolse/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Samarth-kolse/LeetCode/tree/master/0078-subsets) |
 | [0169-majority-element](https://github.com/Samarth-kolse/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Samarth-kolse/LeetCode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Samarth-kolse/LeetCode/tree/master/0217-contains-duplicate) |
@@ -223,4 +224,9 @@ A collection of LeetCode questions with solutions.
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Samarth-kolse/LeetCode/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/Samarth-kolse/LeetCode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Samarth-kolse/LeetCode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->

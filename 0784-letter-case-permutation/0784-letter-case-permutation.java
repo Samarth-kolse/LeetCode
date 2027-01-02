@@ -1,23 +1,25 @@
 class Solution {
-    public void fun(char[] arr, int i, List<String> ans) {
-        if (i == arr.length) {
-            ans.add(new String(arr));
+    public void fun(StringBuilder sb, int i, List<String> ans) {
+        if (i == sb.length()) {
+            ans.add(sb.toString());
             return;
         }
-        if (arr[i] >= '0' && arr[i] <= '9') {
-            fun(arr, i + 1, ans);
-        } else {
-            arr[i] = Character.toUpperCase(arr[i]);
-            fun(arr, i + 1, ans);
 
-            arr[i] = Character.toLowerCase(arr[i]);
-            fun(arr, i + 1, ans);
+        char c = sb.charAt(i);
+        if (c >= '0' && c <= '9') {
+            fun(sb, i + 1, ans);
+        } else {
+            sb.setCharAt(i, Character.toUpperCase(c));
+            fun(sb, i + 1, ans);
+
+            sb.setCharAt(i, Character.toLowerCase(c));
+            fun(sb, i + 1, ans);
         }
     }
 
     public List<String> letterCasePermutation(String s) {
         List<String> ans = new ArrayList<>();
-        fun(s.toCharArray(), 0, ans);
+        fun(new StringBuilder(s), 0, ans);
         return ans;
     }
 }
